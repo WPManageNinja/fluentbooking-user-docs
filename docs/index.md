@@ -12,7 +12,7 @@ hero:
       link: /install-activate-and-update-fluentbooking
       theme: brand
     - text: Dev Docs
-      link: https://fluentbooking.com
+      link: https://developers.fluentbooking.com/
       theme: alt
 features:
   - icon: 🚀

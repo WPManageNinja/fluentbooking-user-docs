@@ -117,7 +117,7 @@ Only "Getting Started" has `collapsed: false`. To expand a different group by de
 ```js
 nav: [
   { text: 'User Docs', link: '/' },
-  { text: 'Dev Docs', link: 'https://fluentbooking.com', target: '_blank' },
+  { text: 'Dev Docs', link: 'https://developers.fluentbooking.com/', target: '_blank' },
   { text: 'Changelog', link: '/changelog' },
   { text: 'Website', link: 'https://fluentbooking.com', target: '_blank' },
 ],
