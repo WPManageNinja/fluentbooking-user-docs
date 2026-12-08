@@ -9,9 +9,6 @@ description: Sell consultations and services via FluentCart. Use FluentCart chec
 
 This keeps your sales and appointments within a single, seamless ecosystem without needing extra plugins.Follow these steps to connect FluentCart with your booking events:
 
-> [!Note]
-> The FluentCart integration works with the free versions of both plugins. You do not need FluentBooking Pro or FluentCart Pro, and you do not need to enable the FluentBooking [Payment Module](/how-to-take-payment-in-bookings#enable-the-global-payment-module).
-
 ::: tip Important
 You need the FluentCart plugin installed and at least one [booking event](/how-to-create-new-events) created in FluentBooking before activating this integration.
 :::
@@ -22,7 +19,7 @@ First, ensure FluentCart is installed and active on your WordPress site.
 
 Log in to your WordPress dashboard. Navigate to **FluentBooking** and select **Settings** from the top menu bar.
 
-Next, click **Advanced Features & Addons**. Once the FluentCart plugin is installed and activated, **FluentCart** shows **System Enabled** under **Recommended Plugins and Addons**.
+Next, click on **"Advanced Features & Addons."** Here, you will see the system automatically enabled once you install and activate the FluentCart plugin.
 
 ![Activate the FluentCart Module](/images/integrations/fluentcart-integration-with-fluentbooking/activate-the-fluentcart-module-scaled.webp)
 
@@ -30,22 +27,25 @@ Next, click **Advanced Features & Addons**. Once the FluentCart plugin is instal
 
 Once the module is active, you need to connect it to a specific calendar event.
 
-Go to **Calendars** from your FluentBooking dashboard. Click the **Edit** button on the specific event you want to monetize. If you have not created a booking event yet, [create one](/how-to-create-new-events) first.
+Go to **Booking Calendars** from your FluentBooking dashboard. Click the **Edit** button on the specific event you want to monetize. If you haven’t created a booking event yet, click on the **+New** button.
 
 ![Configure FluentCart Inside Your Booking Event](/images/integrations/fluentcart-integration-with-fluentbooking/edit-calendar-02-scaled.webp)
 
 ### Set Up the Product and Checkout
 
-From the left sidebar menu, select **Payment Settings**. Then, check the **Enable this event as Paid and collect payment on booking** box.
+From the left sidebar menu, select **Payment Settings**. Then, check the box to enable **"Enable this payment as Paid and collect payment on booking**''.
 
-Under **Checkout Method**, select **Use FluentCart Checkout**.
+Under **Payment Method**, select **FluentCart Checkout** from the dropdown menu.
 
-**Select FluentCart Product:** Choose the product for this service from your existing FluentCart products. Each event can use its own product.
+**Select a Product:** You will see a dropdown list of your existing FluentCart products. Select the appropriate product for this service.
 
 >[!Note]
 > If you don't have a product yet, click **+ New** to create one directly from this screen.
+>
+>
+> **Free Version Note:** Users on the free version can connect to only **one product**.
 
-**Multiple Durations (Optional):** To charge a different price for each duration, first turn on **Allow Attendee to select duration** under **Event Details**. Then, in **Payment Settings**, check **Enable multiple payment options based on duration** and select a product for each duration. Click the **Save Changes** button to finalize the setup.
+**Multiple Durations (Optional):** If you have set up multiple meeting durations for your event, you can assign different products and prices to specific durations. Click the **Save Changes** button to finalize the setup.
 
 ![Multiple Durations](/images/integrations/fluentcart-integration-with-fluentbooking/payment-settings-03-scaled.webp)
 
@@ -78,4 +78,4 @@ The booking details sidebar also shows a **Cart Profile** widget for the attende
 ![Order details](/images/integrations/fluentcart-integration-with-fluentbooking/order-details-7-scaled.webp)
 
 
-**Congratulations!** You have successfully integrated FluentCart with FluentBooking, turning your appointments into a fully connected FluentCart-powered sales channel.
+**Congratulations!** You have successfully integrated FluentCart with FluentBooking, turning your appointments into a fully connected WooCommerce-powered sales channel.
