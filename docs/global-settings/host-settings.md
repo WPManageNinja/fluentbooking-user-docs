@@ -24,7 +24,7 @@ Within the host settings, you can make the following adjustments for your host:
 - **Calendar/Host Avatar:** Change the image representing your host in FluentBooking. By default, it will show you the [Gravatar image](https://gravatar.com/), if you have any.
 - **Featured Image:** Add an appealing image to showcase your host profile; the image will be used once you share the link on any social media.
 - **Host Name/Calendar Name:** Edit or add a name for your host.
-- **Host Phone:** To get event notifications on your phone via SMS
+- **Host Phone:** To get event notifications on your phone via SMS. Sending SMS needs the [Twilio integration](/twilio-integration-with-fluentbooking), which requires [FluentBooking Pro](https://fluentbooking.com/pricing/).
 - **About:** Include a description or introduction for your host/calendar profile.
 - **Enable Landing Page Feature for this Calendar:** This feature enables you to share your public **profile URL** with anyone. You can customize the link behavior; you can show **All Booking Forms** or you can show **Selected Booking Forms**.
 

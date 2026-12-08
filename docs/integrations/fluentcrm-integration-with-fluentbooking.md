@@ -10,7 +10,7 @@ description: Connect FluentBooking with FluentCRM for email automation, tags, an
 This integration between FluentCRM and FluentBooking simplifies the process of adding event attendees to your FluentCRM customer list for business growth and marketing lead collection.
 
 > [!Note]
-> The FluentCRM integration is only available in **FluentBooking Pro**. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+> The FluentCRM integration is available in the free version of FluentBooking. You do not need FluentBooking Pro.
 
 ::: tip Important
 You need to have the FluentCRM plugin installed and activated, and at least one [host](/how-to-create-a-new-host) created in FluentBooking, before configuring this integration.

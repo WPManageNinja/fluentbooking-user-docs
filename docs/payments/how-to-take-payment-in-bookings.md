@@ -8,11 +8,11 @@ description: Enable payments for your events—Stripe, PayPal, WooCommerce, or o
 FluentBooking provides a complete solution to accept payments for your services. You can connect popular gateways like Stripe and PayPal, use WooCommerce, or even accept offline payments. This guide will walk you through the entire process, from initial setup to configuring your first paid event.
 
 >[!Note]
->Payment features are only available in **FluentBooking Pro**. You’ll need the FluentBooking Pro plugin to use them.
+>Native payment methods (Stripe, PayPal, and Offline Payment), WooCommerce checkout, and coupons are only available in **FluentBooking Pro**. In the free version, you can still take payments through [FluentCart](/fluentcart-integration-with-fluentbooking).
 
 ## Enable the Global Payment Module
 
-Before you can charge for any event, you must first activate the main payment module.
+Before you can use the native payment methods (Stripe, PayPal, or Offline Payment), you must first activate the main payment module. [FluentCart checkout](#use-fluentcart-checkout-recommended) does not need it.
 
 Start by going to the **Settings** menu at the top of your dashboard. In the left sidebar, click on **Payment**, then select **Payment Settings**. Now, switch on the **Enable Payment Module** option.
 
@@ -73,7 +73,7 @@ If it is not installed yet, go to **Settings → Advanced Features & Addons**, a
 
 Now, select Use **FluentCart Checkout** from the **Checkout Method** options. Choose from your existing **FluentCart Products**. The booking price will automatically sync with the product price set in FluentCart.
 
-This method allows you to leverage FluentCart’s advanced features like Order Bumps and Coupons. You can also create a new product by clicking the **+New** button.
+This method lets you use FluentCart features such as Coupons and Order Bumps (Order Bumps require FluentCart Pro). You can also create a new product by clicking the **+ New** button.
 
 After that, click **Save Changes** button to finalize.
 

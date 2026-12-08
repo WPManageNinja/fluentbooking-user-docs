@@ -33,9 +33,9 @@ These are the available shortcodes:
 
 - `[fluent_booking]` — Add a booking event
 - `[fluent_booking_calendar]` — Display calendar and events
-- `[fluent_booking_team]` — Display team events
+- `[fluent_booking_team]` — Display team events (team events require FluentBooking Pro)
 - `[fluent_booking_lists]` — Display bookings for logged-in users
-- `[fluent_booking_panel]` — Embed the booking frontend panel
+- `[fluent_booking_panel]` — Embed the booking frontend panel (FluentBooking Pro)
 
 Use the following shortcodes exactly as needed:
 
@@ -132,6 +132,9 @@ For example:
 - **no_bookings:** Message to display if no bookings are found.
 
 ### Embedding a Booking Frontend Panel
+
+> [!Note]
+> This shortcode is only available in FluentBooking Pro. Without Pro, the shortcode does not exist on your site.
 
 This shortcode is designed to display a comprehensive booking management frontend panel on your website. It provides users with a centralized interface to view, manage, and track their bookings. This shortcode is particularly useful for logged-in users who need a way to interact with their booking details.
 

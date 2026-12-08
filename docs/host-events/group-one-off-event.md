@@ -10,6 +10,9 @@ FluentBooking enables you to create a One-off event, designed for a single occur
 In this guideline, we'll provide a detailed overview of how to create a Group One-off event and explore the features of this event type.
 
 
+> [!Note]
+> One-off events are only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 ## Create a Group One-off Event
 
 To create a **Group One-off Event**, navigate to the **Calendars** section in the FluentBookings navbar. In the top right corner, click the **New** button, and then select the **One-off Event** option from the drop-down menu.

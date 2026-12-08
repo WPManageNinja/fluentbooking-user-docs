@@ -18,7 +18,7 @@ The Overview section is the row of four stat tiles at the top of the dashboard. 
 - **Date Range** (top right): Pick the period you want every tile and chart to reflect. The default is the last 30 days.
 - **Total Bookings**: Every booking created in the selected period, regardless of status.
 - **Completed Bookings**: Bookings whose meeting time has already passed without being canceled.
-- **Total Payment** or **Cancelled Bookings**: When payments are active on your site, this tile shows the revenue collected from paid bookings in the selected period. Otherwise, it shows the number of **Cancelled Bookings** in that period.
+- **Total Payment** or **Cancelled Bookings**: When payments are active on your site with FluentBooking Pro, this tile shows the revenue collected from paid bookings in the selected period. Without Pro, or when payments are not active, it shows the number of **Cancelled Bookings** in that period.
 - **Total Guests**: Unique guests who have booked with you across all time (not filtered by the date range).
 
 ## Booking Trends

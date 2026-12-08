@@ -9,6 +9,9 @@ FluentBooking's **Round Robin** feature allows you to efficiently organize team 
 
 Here's a step-by-step guide on how to set up a Round Robin booking event:
 
+> [!Note]
+> Round Robin events are only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 <div class="video-container">
   <iframe src="https://www.youtube.com/embed/D2PlFiAb6_8" title="Set Round Robin Bookings" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>

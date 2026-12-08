@@ -26,6 +26,16 @@ FluentBooking is designed for anyone who needs to accept appointments on a WordP
 - **Unlimited hosts, events, and bookings** on every plan.
 - **Backed by the WPManageNinja ecosystem.** Deep integrations with [Fluent Forms](/fluent-form-integration-with-fluentbooking), [FluentCRM](/fluentcrm-integration-with-fluentbooking), [FluentBoards](/fluentboards-integration-with-fluentbooking), and [FluentCart](/fluentcart-integration-with-fluentbooking).
 
+## Free and Pro at a glance
+
+| Area | Free | Pro |
+|---|---|---|
+| **Event types** | One-to-One | Group, Round Robin, Collective, Recurring, One-off |
+| **Integrations** | FluentCRM, Fluent Forms, FluentBoards, FluentCart, Elementor | Google Calendar & Meet, Outlook Calendar & MS Teams, Apple Calendar, Nextcloud Calendar, Zoom, Twilio, Webhooks, WooCommerce |
+| **Payments** | FluentCart checkout | Stripe, PayPal, Offline Payment, WooCommerce, coupons |
+| **Booking tools** | Availability, booking limits, email notifications | Custom booking questions, advanced event settings, SMS notifications, calendar view, private notes, spam protection |
+| **Team** | Multiple hosts | Team events, team permissions, Frontend Booking Panel |
+
 ## Core building blocks
 
 FluentBooking is organized around four primary concepts. Understanding how they fit together makes everything else faster to learn.
@@ -42,11 +52,11 @@ FluentBooking is organized around four primary concepts. Understanding how they 
 FluentBooking covers just about every booking pattern you would actually use in a real business. Whether you run 1:1 calls or coordinate a panel interview, there is a built-in event type for it.
 
 - **[One-to-One](/how-to-create-new-events):** The classic format. One guest books one host for a single slot. Best for discovery calls, coaching sessions, intake meetings, and demos.
-- **[Group Events](/group-one-off-event):** One host, many guests. Use this for webinars, online classes, or workshops where you set a capacity limit and let people fill the seats.
-- **[Round Robin](/how-to-set-round-robin-bookings):** Hand each booking to whichever team member is most available. This is the sales-team favorite because it keeps lead distribution fair and avoids the "first to respond wins" scramble.
-- **[Collective](/collective-booking-event):** Pull two or more hosts into the same meeting automatically. Useful for panel interviews, joint sales pitches, or any call where the guest needs to meet your full team at once.
-- **[Recurring Events](/set-recurring-events):** Sell a multi-session package as a single booking. The guest picks the start date once, and the whole series gets locked in—coaching programs, 6-week courses, weekly therapy, that kind of thing.
-- **[Single One-off Event](/single-one-off-event)** and **[Group One-off Event](/group-one-off-event):** Tied to a specific date. Great for a launch webinar, a Saturday workshop, or a guest masterclass that runs once and does not repeat.
+- **[Group Events](/group-one-off-event)** (Pro): One host, many guests. Use this for webinars, online classes, or workshops where you set a capacity limit and let people fill the seats.
+- **[Round Robin](/how-to-set-round-robin-bookings)** (Pro): Hand each booking to whichever team member is most available. This is the sales-team favorite because it keeps lead distribution fair and avoids the "first to respond wins" scramble.
+- **[Collective](/collective-booking-event)** (Pro): Pull two or more hosts into the same meeting automatically. Useful for panel interviews, joint sales pitches, or any call where the guest needs to meet your full team at once.
+- **[Recurring Events](/set-recurring-events)** (Pro): Sell a multi-session package as a single booking. The guest picks the start date once, and the whole series gets locked in—coaching programs, 6-week courses, weekly therapy, that kind of thing.
+- **[Single One-off Event](/single-one-off-event)** and **[Group One-off Event](/group-one-off-event)** (Pro): Tied to a specific date. Great for a launch webinar, a Saturday workshop, or a guest masterclass that runs once and does not repeat.
 
 ## Availability and scheduling controls
 
@@ -86,11 +96,11 @@ Once the calendar is configured, you have four ways to actually show it to visit
 
 If you have multiple hosts working together, build a [Team Booking Page](/create-team-booking-page) so visitors can pick the right person from a single grid. And if you want the URLs to look tidy, you can [clean up the booking-page URL](/how-to-prettify-landing-page-url) for sharing in emails and ads.
 
-## Payments and coupons (Pro)
+## Payments and coupons
 
-FluentBooking Pro turns the booking calendar into a paid checkout. Guests pick a slot, pay, and the booking only gets confirmed once payment clears.
+FluentBooking Pro turns the booking calendar into a paid checkout. Guests pick a slot, pay, and the booking only gets confirmed once payment clears. In the free version, you can take payments through [FluentCart](/fluentcart-integration-with-fluentbooking) checkout. The native payment methods and coupons below need Pro.
 
-- **[Set Up the Payment Module](/how-to-take-payment-in-bookings):** The master switch. Enable this first—every payment method and the coupon system depend on it.
+- **[Set Up the Payment Module](/how-to-take-payment-in-bookings):** The master switch for the native payment methods and coupons. Enable it first if you use them. FluentCart checkout does not need it.
 - **[Multiple Pricing Options](/take-multi-payments):** Charge different amounts for different session lengths. A 30-minute consult at one price, a 60-minute deep dive at another, all from the same event.
 - **[Stripe](/stripe-integration-with-fluent-booking):** Accept credit and debit cards through Stripe's hosted checkout. The most common setup for online businesses.
 - **[PayPal](/paypal-integration-with-fluentbooking):** For audiences that prefer PayPal, or markets where it converts better than card payments.
@@ -101,16 +111,16 @@ FluentBooking Pro turns the booking calendar into a paid checkout. Guests pick a
 
 ## Integrations
 
-FluentBooking Pro plugs into the tools you already use, so bookings don't sit in a silo. Head to the [Integrations Overview](/integrations-overview) for the full setup map, or jump straight to the integration you need below.
+FluentBooking plugs into the tools you already use, so bookings don't sit in a silo. FluentCRM, Fluent Forms, FluentBoards, FluentCart, and Elementor work in the free version. Calendar sync, video meetings, WooCommerce, Twilio, and webhooks need FluentBooking Pro. Head to the [Integrations Overview](/integrations-overview) for the full setup map, or jump straight to the integration you need below.
 
-**Calendar sync (so you never get double-booked):**
+**Calendar sync (so you never get double-booked, Pro):**
 
 - **[Google Calendar & Meet](/google-calendar-meet-integration-with-fluent-booking):** Two-way sync with Google Calendar, plus auto-generated Google Meet links on every booking.
 - **[Outlook Calendar](/outlook-calendar-integration-with-fluent-booking):** The same two-way sync for Microsoft 365 and Outlook users.
 - **[Apple Calendar](/apple-calendar-integration-with-fluent-booking):** Connect iCloud calendars using an app-specific password.
 - **[Nextcloud Calendar](/nextcloud-calendar-integration-with-fluentbooking):** For self-hosted Nextcloud setups using CalDAV.
 
-**Video meetings (join links generated automatically):**
+**Video meetings (join links generated automatically, Pro):**
 
 - **[Zoom](/zoom-integration-with-fluentbooking):** Create a unique Zoom meeting for every booking and include the join link in the confirmation email.
 - **Google Meet:** Bundled with the Google Calendar integration above—no separate setup needed.

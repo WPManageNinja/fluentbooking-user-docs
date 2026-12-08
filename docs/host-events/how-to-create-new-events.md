@@ -10,6 +10,9 @@ Creating a new event in FluentBooking is the foundation of your scheduling syste
 In this guide, we'll provide you with step-by-step instructions to create new bookings. Let's get started!
 
 
+> [!Note]
+> One-to-One events are free. Group, team, and One-off events, Zoom, Google Meet, and MS Teams locations, as well as the **SMS Notification**, **Advanced Settings**, and **Webhooks Feeds** tabs, need [FluentBooking Pro](https://fluentbooking.com/pricing/). In **Payment Settings**, only [FluentCart checkout](/fluentcart-integration-with-fluentbooking) works without Pro.
+
 ## Creating New Events
 
 
@@ -42,7 +45,7 @@ Here, you have to give the information about your booking event in the following
  * **A. Event Name:** Enter a suitable title here. This will show on your booking page.
  * **B. Description:** Add a short description of this event.
  * **C. Meeting Duration:** Choose how long your meeting will be.
- * **D. Location:** Choose where the meeting will take place (e.g., Zoom, Google Meet, Phone Call). You can add multiple location options by clicking on the **+ Add another location option** button. If the list of location choices fails to load, click **Retry** to reload it without refreshing the page.
+ * **D. Location:** Choose where the meeting will take place (e.g., Zoom, Google Meet, Phone Call). You can add multiple location options by clicking on the **+ Add another location option** button. If the list of location choices fails to load, click **Retry** to reload it without refreshing the page. Zoom, Google Meet, and MS Teams locations need [FluentBooking Pro](https://fluentbooking.com/pricing/); in the free version, those options appear locked.
 
 After that, click on the **Continue** button to save it.
 

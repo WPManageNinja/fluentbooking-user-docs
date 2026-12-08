@@ -10,6 +10,9 @@ description: Offer multi-session packages (coaching, courses, therapy). Let clie
 This guide will explain every setting in detail so you can configure it perfectly for your needs.
 
 
+> [!Note]
+> Recurring Events are only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 ## Step 1: Open Your Event Settings
 
 First, you need to select which event you want to turn into a recurring series.

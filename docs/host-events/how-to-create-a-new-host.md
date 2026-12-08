@@ -8,6 +8,9 @@ description: Add a calendar host in FluentBooking so you can set availability an
 With FluentBooking you can set your availability, and attendees simply can choose a suitable time slot to schedule meetings with you and your team. In FluentBooking you can create calendars or hosts for your meetings. In this guide, we'll walk you through the effortless steps to create a host in FluentBooking.
 
 
+> [!Note]
+> The **Group** booking type requires [FluentBooking Pro](https://fluentbooking.com/pricing/). **One-to-One** booking is available in the free version.
+
 ## Creating a Host In FluentBooking
 
 
@@ -33,7 +36,7 @@ You have to give the information about your booking event in the following field
  * **A. Event Name**: Enter a suitable title here. This will show on your booking page.
  * **B. Description:** Add a short description of this event.
  * **C. Meeting Duration:** Choose how long your meeting will be.
- * **D. Location:** Choose where the meeting will take place (e.g., Zoom, Google Meet, Phone Call). You can add multiple location options by clicking on the **+ Add another location option** button.
+ * **D. Location:** Choose where the meeting will take place (e.g., Zoom, Google Meet, Phone Call). You can add multiple location options by clicking on the **+ Add another location option** button. Zoom, Google Meet, and MS Teams locations need [FluentBooking Pro](https://fluentbooking.com/pricing/); in the free version, those options appear locked.
  * **E. Select your Timezone:** Choose your local timezone. FluentBooking ensures that the meeting time is shown accurately both to you and the attendee based on your timezone.
 
 

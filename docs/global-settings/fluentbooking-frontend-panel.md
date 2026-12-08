@@ -7,6 +7,9 @@ description: Let users view, manage, and cancel bookings from the front end with
 
 FluentBooking enables you to create a frontend panel where you and your users can effortlessly view, manage, and cancel bookings without needing to access the admin dashboard. Read this article to learn more about the FluentBooking Frontend Panel.
 
+> [!Note]
+> The Frontend Booking Panel is only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 <div class="video-container">
   <iframe src="https://www.youtube.com/embed/tMs_gYF448k" title="FluentBooking Frontend Panel" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
@@ -53,7 +56,7 @@ Enter the edit mode of the selected page and paste the shortcode you copied earl
 
 Only Admins and WordPress users assigned as Hosts in FluentBooking can log in to the Frontend Panel and manage their bookings.
 
-If you are running FluentBooking Pro, the license notice appears in the Frontend Panel as well as in the WordPress admin, so hosts who work only from the frontend can see when a license needs attention. To review your license, see [Install & Activate FluentBooking Pro](/how-to-install-activate-fluent-booking#check-your-license-status).
+If you are running FluentBooking Pro, the license notice appears in the Frontend Panel as well as in the WordPress admin, so administrators who work only from the frontend can see when a license needs attention. To review your license, see [Install & Activate FluentBooking Pro](/how-to-install-activate-fluent-booking#check-your-license-status). Only users who can manage site options see this notice, so other hosts do not.
 
 ## Preview of Frontend Panel
 

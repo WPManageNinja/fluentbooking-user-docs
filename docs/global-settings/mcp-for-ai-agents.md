@@ -63,7 +63,7 @@ A green **Connected** badge in the top-right of the page is your confirmation th
 
 Every tool you expose stays loaded in the agent's context for the whole conversation, so FluentBooking lets you enable only the groups you actually need. Under **Toolsets**, tick the ones you want:
 
-- **Core:** Bookings, availability, event types, diagnostics, and reporting. Always on — 9 tools, about 3.8k tokens of context.
+- **Core:** Bookings, availability, event types, diagnostics, and reporting. Always on — 9 tools, about 3.8k tokens of context. With FluentBooking Pro, Core has 10 tools (about 4.4k tokens), because it adds the private notes tool.
 - **Scheduling setup:** Lets the agent create and edit event types and availability schedules — 4 tools, about 1.5k tokens.
 - **Payments:** Lets the agent read booking orders and transactions. Requires **FluentBooking Pro** — 1 tool, about 378 tokens.
 

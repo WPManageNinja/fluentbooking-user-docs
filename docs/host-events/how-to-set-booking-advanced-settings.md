@@ -9,6 +9,9 @@ FluentBooking is the ultimate tool for managing your website's bookings. It offe
 
 In this article, we will explore the booking advanced features available in the Advanced Settings section.
 
+> [!Note]
+> Advanced Settings are only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 ::: tip Important
 This page assumes you have already [created a booking event](/how-to-create-new-events).
 :::

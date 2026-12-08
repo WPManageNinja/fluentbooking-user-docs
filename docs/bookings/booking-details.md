@@ -47,6 +47,9 @@ After opening a booking, you can easily delete completed bookings. Simply click 
 
 ### Calendar View
 
+> [!Note]
+> Calendar View is only available in FluentBooking Pro.
+
 Want to see all your bookings in one place? Just choose the **Calendar** option. You can look at your schedule by day, week, or month. Click on any booking to see the details or make quick changes.
 
 **Day View:** Click on **Day** to see all your bookings for one day, hour by hour. It’s great if you have a busy schedule and want to stay on top of things.

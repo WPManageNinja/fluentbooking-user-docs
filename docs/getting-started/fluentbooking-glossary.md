@@ -80,7 +80,7 @@ A quick-reference guide to every key term, feature, and concept you will encount
 
 * **Global Email Settings**: Site-wide configuration for the sender name, sender email address, reply-to address, and email footer used across all booking notification emails. See [Email & Notification Settings](/global-email-settings).
 
-* **Global Payment Module**: The master switch that enables payment functionality across your entire FluentBooking installation. You must turn it on before configuring Stripe, PayPal, WooCommerce, or FluentCart as payment methods. See [Set Up Payments](/how-to-take-payment-in-bookings).
+* **Global Payment Module**: The switch that enables the native payment methods (Stripe, PayPal, and Offline Payment) across your FluentBooking installation. [FluentCart checkout](/fluentcart-integration-with-fluentbooking) does not need it. See [Set Up Payments](/how-to-take-payment-in-bookings#enable-the-global-payment-module).
 
 * **Group One-off Event**: A one-time event that accepts multiple attendees simultaneously up to a configured guest limit — for example, a webinar or workshop on a specific date. See [Group One-off Event](/group-one-off-event).
 

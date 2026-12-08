@@ -9,6 +9,9 @@ This feature allows you to assign multiple hosts to a single meeting with one cl
 
 In this article, we'll guide you through the step-by-step process of creating a Collective Booking effortlessly.
 
+> [!Note]
+> Collective Booking is only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 ## Create Collective Booking
 
 To create a Collective Booking, navigate to your Fluent Booking dashboard and click on **Calendar** in the navigation bar.

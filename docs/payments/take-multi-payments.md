@@ -9,8 +9,11 @@ FluentBooking allows you to charge multiple pricing options for a booking based 
 
 This article will guide you through the process of setting up the **Multi-Payments** feature in the **Booking Event**.
 
+> [!Note]
+> Multiple pricing options with Stripe, PayPal, Offline Payment, or WooCommerce need [FluentBooking Pro](https://fluentbooking.com/pricing/). With [FluentCart checkout](/fluentcart-integration-with-fluentbooking), they also work in the free version.
+
 ::: tip Important
-Before configuring multiple pricing options, make sure the global [Payment Module](/how-to-take-payment-in-bookings#enable-the-global-payment-module) is enabled and at least one payment platform (Stripe, PayPal, or Offline) is configured.
+For native payments (Stripe, PayPal, or Offline), make sure the global [Payment Module](/how-to-take-payment-in-bookings#enable-the-global-payment-module) is enabled and at least one payment platform is configured. For [FluentCart checkout](/fluentcart-integration-with-fluentbooking), you only need the FluentCart plugin and a product for each duration.
 :::
 
 ## Enable Payment Modules

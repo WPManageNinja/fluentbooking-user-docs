@@ -7,6 +7,9 @@ description: Control who can view or edit bookings by WordPress role. Assign hos
 
 Managing your team in FluentBooking is a simple way to delegate scheduling tasks. This feature allows you to decide exactly who can view or edit bookings, keeping your workflow organized and your data secure.
 
+> [!Note]
+> Team permissions are only available in FluentBooking Pro. You will need the [FluentBooking Pro](https://fluentbooking.com/pricing/) plugin to access this feature.
+
 ## User Role Management Based on WordPress Role
 
 WordPress **Administrator** users will be the default **Admin** of the **FluentBooking** plugin. By default, the Admin of the website can set the Host for FluentBooking.

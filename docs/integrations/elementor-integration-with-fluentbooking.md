@@ -15,6 +15,9 @@ Elementor exposes **three FluentBooking widgets** in the left-hand elements pane
 
 In this guide, you learn how to add and configure each widget on your WordPress pages and posts.
 
+> [!Note]
+> The Elementor integration is available in the free version of FluentBooking. You do not need FluentBooking Pro.
+
 ::: tip Important
 Before adding a widget, make sure you have created at least one [host](/how-to-create-a-new-host) and [booking event](/how-to-create-new-events) in FluentBooking.
 :::

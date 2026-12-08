@@ -8,6 +8,9 @@ description: Add custom form fields (questions) to your booking flow. Collect gu
 
 With FluentBooking, you can create customized questions for the guests attending your booking events. In this guide, we'll provide you with clear instructions on how to set up these questions for your bookings.
 
+> [!Note]
+> The default booking questions can be edited in the free version. Adding your own custom questions requires [FluentBooking Pro](https://fluentbooking.com/pricing/).
+
 ::: tip Important
 This page assumes you have already [created a booking event](/how-to-create-new-events).
 :::
@@ -23,7 +26,7 @@ Once you're in the booking event settings, look for the **Booking Questions** se
  * **Edit existing questions:** If you need to make changes to the questions that are already there, just click the **Edit** button. A popup will appear, and you will be able to edit the question.
  * **Delete unwanted questions:** If there's a question you no longer want, click the **Delete** button on the right side of that question. A confirmation dialog will appear and click **Confirm** to permanently remove the question.
 
-To add a new question, simply click the **Add more questions for the invitees** button.
+To add a new question, simply click the **Add more questions for invitees** button.
 
 ## Manage Other Questions
 
