@@ -38,12 +38,15 @@ You have to give the information about your booking event in the following field
  * **C. Meeting Duration:** Choose how long your meeting will be.
  * **D. Location:** Choose where the meeting will take place (e.g., Zoom, Google Meet, Phone Call). You can add multiple location options by clicking on the **+ Add another location option** button. Zoom, Google Meet, and MS Teams locations need [FluentBooking Pro](https://fluentbooking.com/pricing/); in the free version, those options appear locked.
  * **E. Select your Timezone:** Choose your local timezone. FluentBooking ensures that the meeting time is shown accurately both to you and the attendee based on your timezone.
+ * **F. Booking page address:** Choose the address people use to book this host. It starts from the host's name, and FluentBooking checks it as you type so you know it is free. You can [change it later](/host-settings#change-your-booking-page-address) in the host settings.
 
 
 After that, click on the **Continue** button to save it.
 
 
-![Choose Tomezone](/images/host-events/how-to-create-a-new-host/event-details-05-08-2025_03_10_pm.webp)
+![Event details for a new host with the timezone and booking page address fields](/images/host-events/how-to-create-a-new-host/new-host-event-details.webp)
+
+If the host does not have weekly hours yet, FluentBooking asks you to set them or pick an existing schedule before the event is saved. See [Set Availability for a New Host](/how-to-create-new-events#set-availability-for-a-new-host).
 
 
 And that's it! You can repeat these steps to create as many calendars or hosts as you need on FluentBooking. Enjoy the ease and convenience of scheduling meetings with your team and attendees.

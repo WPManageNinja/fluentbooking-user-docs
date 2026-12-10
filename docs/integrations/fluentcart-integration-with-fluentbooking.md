@@ -78,4 +78,16 @@ The booking details sidebar also shows a **Cart Profile** widget for the attende
 ![Order details](/images/integrations/fluentcart-integration-with-fluentbooking/order-details-7-scaled.webp)
 
 
+### When a Payment Arrives Late
+
+Sometimes a payment comes in after a pending booking has already been cancelled and its time slot released. When that happens, FluentBooking:
+
+- Records the payment on the booking and links it to the FluentCart order.
+- Adds a note to the booking's activity log.
+- Emails the hosts so they know about it.
+
+The booking stays cancelled, so nobody is double-booked. You can then decide whether to rebook the attendee or refund the payment.
+
+Also, when a payment fails, auto-cancel now releases the time slot so other people can book it.
+
 **Congratulations!** You have successfully integrated FluentCart with FluentBooking, turning your appointments into a fully connected WooCommerce-powered sales channel.

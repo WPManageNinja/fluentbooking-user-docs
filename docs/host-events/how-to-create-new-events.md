@@ -51,6 +51,15 @@ After that, click on the **Continue** button to save it.
 
 ![Event Details](/images/host-events/how-to-create-new-events/event-details-2-scaled.webp)
 
+### Set Availability for a New Host
+
+If the host does not have a default schedule yet, the event screen also asks when people can book them. You can choose one of these options:
+
+- **Set my weekly hours:** Set the days and hours you are available. This becomes the host's default schedule, and you can change it any time under [Availability](/availability-management).
+- **Use an existing schedule:** Pick a schedule you have already created.
+
+You need to choose one before you can save the event. If you are creating an event for another host, you need permission to manage that host's availability.
+
 In the next step, you’ll find settings for your booking, including:
 
 

@@ -111,3 +111,14 @@ If desired, you can select the default **Host Number** or you can give a **Custo
 
 
 ![Send Option](/images/integrations/twilio-integration-with-fluentbooking/new-3-1.webp)
+
+## Send a Follow-up SMS After the Meeting
+
+You can also send a follow-up by SMS once a meeting ends. In the **SMS Notification** settings of your event, you will find two follow-up templates:
+
+- **Configure Follow-up SMS to Attendee:** Thanks the attendee and invites them to book again.
+- **Configure Follow-up SMS to Organizer (You):** Tells you the meeting is complete.
+
+Both are turned off by default. Click **Edit** on the one you want, write your message, and set the **Timing** in **Minutes After**, **Hours After**, or **Days After**. The time counts from the end of the meeting. Click **+ Add Another Follow-up** to send more than one, then click **Save SMS**.
+
+Follow-up SMS works the same way as [follow-up emails](/email-notifications-for-events#sending-a-follow-up-after-the-meeting).

@@ -65,6 +65,12 @@ Create the [booking questions](/how-to-set-booking-questions) on the event first
 
 Once mapped, an answer submitted through that form field is saved as the booking's answer to the matching question, exactly as if the guest had answered it on the FluentBooking form. This gives your team the same context in the booking details page whether the attendee booked through Fluent Forms or your regular booking form.
 
+## When a Payment Arrives Late
+
+If your form takes payment, the payment can sometimes come in after a pending booking has already been cancelled and its time slot released. When that happens, FluentBooking records the payment on the booking, links it to the form entry, adds a note to the booking's activity log, and emails the hosts.
+
+The booking stays cancelled, so nobody is double-booked. You can then decide whether to rebook the attendee or refund the payment.
+
 ## Preview of Added FluentBooking Field
 
 Here is a preview of the form with the **FluentBooking** field.
