@@ -5,7 +5,7 @@ description: Configure FluentBooking event email templates, toggles, shortcodes,
 
 # Email Notifications 
 
-FluentBooking allows you to send automatic email notifications for various actions like booking confirmation, reminders, rescheduling, and cancellations. These notifications keep both you and your attendees updated throughout the booking lifecycle.
+FluentBooking allows you to send automatic email notifications for various actions like booking confirmation, reminders, follow-ups after the meeting, rescheduling, and cancellations. These notifications keep both you and your attendees updated throughout the booking lifecycle.
 
 In this guide, you learn how to configure and customize these email notification settings for your specific booking events.
 
@@ -47,6 +47,36 @@ When you click **Edit** on a core template for example, **Booking Confirmation E
 - **Save:** Click the blue **Save Email** button to apply your updates.
 
 ![Customize a notification template](/images/host-events/email-notifications-for-events/booking-confirmation-email-notification-04.webp)
+
+## Sending a Follow-up After the Meeting
+
+Follow-up emails go out after a meeting ends. Use them to thank your attendee and invite them to book again, or to remind yourself to wrap up the booking. Both follow-ups are turned off by default.
+
+You can find two follow-up templates in the **Notification Settings** list:
+
+- **Configure Follow-up Email to Attendee:** Thanks the attendee for the meeting and links to book again.
+- **Configure Follow-up Email to Organizer (You):** Tells you the meeting is complete and links to the booking.
+
+![Follow-up email templates in the Notification Settings list](/images/host-events/email-notifications-for-events/follow-up-email-list.webp)
+
+To set up a follow-up, click **Edit** on the follow-up you want to send. The editing modal works the same way as the other templates, with one extra **Timing** field.
+
+![Follow-up email editor with the Timing field set to 1 Hours After](/images/host-events/email-notifications-for-events/follow-up-email-timing.webp)
+
+- **Subject and Email Body:** Edit the default message or write your own. You can use the same shortcodes as the other templates.
+- **Timing:** Enter a number and pick **Minutes After**, **Hours After**, or **Days After**. The time counts from the end of the meeting, not the start. The default is 1 hour after.
+- **+ Add Another Follow-up:** Click this to send more than one follow-up from the same template. For example, send a thank-you an hour later and a check-in a week later.
+- **Status:** Check **Enable this notification email**, then click **Save Email**.
+
+A few things to know about follow-ups:
+
+- For group events, the organizer follow-up goes out once for the whole meeting, not once per attendee.
+- If a follow-up time has already passed when the booking is made, that follow-up is skipped.
+- If a booking is rescheduled, the follow-up moves to the new meeting time instead of being sent twice.
+
+::: tip Important
+Want to send the same follow-up by SMS? Set it up under **SMS Notification** with the [Twilio integration](/twilio-integration-with-fluentbooking#send-a-follow-up-sms-after-the-meeting). SMS needs [FluentBooking Pro](https://fluentbooking.com/pricing/).
+:::
 
 ## Customizing Other Notification Settings (with routing options)
 
