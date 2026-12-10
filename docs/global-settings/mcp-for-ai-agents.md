@@ -9,10 +9,10 @@ FluentBooking includes a built-in **MCP (Model Context Protocol)** server that c
 
 Think of MCP as a bridge between your AI client and FluentBooking. Instead of opening the admin and clicking around, the AI calls the same code paths you would, through a secure endpoint on your own site. There is no third-party proxy, no extra service to host, and no API keys to manage outside WordPress.
 
-In this guide, we'll walk you through enabling the server, installing the adapter, connecting your AI client, and understanding exactly what the agent can and cannot do. Let's get started!
+In this guide, we'll walk you through enabling the server, installing the adapter, connecting your AI client with one URL or an application password, and understanding exactly what the agent can and cannot do. Let's get started!
 
 ::: tip Important
-The MCP server ships **switched off**. It also needs the **FluentHub** adapter plugin, which you can install in one click from the settings page, on **WordPress 6.9 or newer**. Only site administrators can change these settings.
+The MCP server ships **switched off**. It also needs the **FluentHub** adapter plugin, which you can install in one click from the settings page, on **WordPress 6.9 or newer**. Only site administrators can change these settings, but anyone with access to FluentBooking can connect an AI app through **FluentHub sign-in**.
 :::
 
 ## Step 1: Enable the MCP Server
@@ -51,33 +51,58 @@ Once the adapter is active, the **Status** panel shows three details worth keepi
 
 | Field | What it shows |
 | --- | --- |
-| **Adapter** | The installed FluentHub version, for example `FluentHub 2.1.1`, with a green **Connected** badge. |
-| **Endpoint URL** | The address your AI client connects to, usually `https://your-site.com/wp-json/fluent-booking/mcp`. Click **Copy** to grab it in one click. |
+| **Adapter** | The installed FluentHub version, for example `FluentHub 2.2.1`, with a green **Connected** badge. |
+| **FluentHub sign-in** | Whether the one-URL connection is **On** or **Off**. See [Step 5](#step-5-connect-with-one-url). |
 | **Tools available** | How many MCP tools are exposed right now. The line underneath notes when FluentBooking Pro tools are included. |
 
-![Status panel showing FluentHub connected, the endpoint URL, and 14 tools available](/images/global-settings/mcp-for-ai-agents/fluentbooking-mcp-3.webp)
+![Status panel showing FluentHub connected, FluentHub sign-in, and 15 tools available](/images/global-settings/mcp-for-ai-agents/fluentbooking-mcp-3.webp)
 
 A green **Connected** badge in the top-right of the page is your confirmation that the adapter is talking to FluentBooking correctly.
 
 ## Step 4: Choose Your Toolsets
 
-Every tool you expose stays loaded in the agent's context for the whole conversation, so FluentBooking lets you enable only the groups you actually need. Under **Toolsets**, tick the ones you want:
+All toolsets are switched on as soon as you turn on the MCP server. Every tool you expose stays loaded in the agent's context for the whole conversation, so you can switch off the groups you do not need. Under **Toolsets**, you will find:
 
-- **Core:** Bookings, availability, event types, diagnostics, and reporting. Always on — 9 tools, about 3.8k tokens of context. With FluentBooking Pro, Core has 10 tools (about 4.4k tokens), because it adds the private notes tool.
-- **Scheduling setup:** Lets the agent create and edit event types and availability schedules — 4 tools, about 1.5k tokens.
-- **Payments:** Lets the agent read booking orders and transactions. Requires **FluentBooking Pro** — 1 tool, about 378 tokens.
+- **Core:** Bookings, availability, event types, diagnostics, and reporting. Always on. With FluentBooking Pro, Core also includes the private notes tool.
+- **Scheduling setup:** Lets the agent create and edit event types and availability schedules.
+- **Payments:** Lets the agent read booking orders and transactions. Requires **FluentBooking Pro**.
 
-Below the list, the page tells you exactly what you are exposing, for example *"Currently exposing 14 tools, about 5.7k tokens."*
+Each toolset shows how many tools it adds and roughly how much context it uses. Below the list, the page shows the total, for example *"Currently exposing 15 tools, about 6.0k tokens."*
 
-Once you have chosen your toolsets, click the **Save Settings** button.
+If you change anything, click the **Save Settings** button.
+
+![Toolsets panel with Core, Scheduling setup, and Payments switched on](/images/global-settings/mcp-for-ai-agents/fluentbooking-mcp-toolsets.webp)
 
 ::: tip Important
-Leave **Scheduling setup** and **Payments** off unless you need them. A smaller toolset means a cheaper, faster, and more accurate agent — and it removes the ability to edit your event types entirely, rather than relying on the agent to behave.
+Switch off **Scheduling setup** and **Payments** if you do not need them. A smaller toolset means a cheaper, faster, and more accurate agent, and it removes the ability to edit your event types entirely, rather than relying on the agent to behave.
 :::
 
-## Step 5: Generate a WordPress Application Password
+## Step 5: Connect With One URL
 
-AI clients sign in using a **WordPress Application Password**. This is built into WordPress 5.6 and later, so no extra plugin is needed. Each application gets its own password, which means you can revoke a single AI client without touching your main login.
+The quickest way to connect an AI app is **FluentHub sign-in**. Your AI app gets one URL and signs in through your WordPress account, so there is no password to create or copy. The same URL also works for every other Fluent plugin on your site that has MCP switched on.
+
+To connect with one URL, follow these steps:
+
+1. Scroll to the **Connect a client** panel on the **MCP for AI Agents** page.
+2. If FluentHub sign-in is off, click **Turn on FluentHub sign-in**. Only a site administrator can do this.
+3. Under **Connect with one URL**, pick the tab for your AI app and copy the snippet. It already contains your one URL.
+4. Paste the snippet into your AI app the same way as described in [Connect Your AI Client](#connect-your-ai-client).
+5. When your AI app asks you to sign in, log in with your WordPress account and approve the connection.
+
+Who can connect this way:
+
+- **Site administrators** can use the URL for every Fluent plugin on the site, and can switch on another plugin's MCP server from the same card.
+- **Anyone else with access to FluentBooking** can use it for FluentBooking. Each tool still limits a host to their own calendars.
+
+::: tip Important
+FluentHub sign-in needs **pretty permalinks** and WordPress **application passwords** to be enabled on your site (application passwords need HTTPS, and some security plugins turn them off). It also needs an up-to-date FluentHub. If any of these is missing, the **Connect a client** panel tells you what to fix, and you can use the application password method below instead.
+:::
+
+Prefer an application password, or your AI app does not support sign-in? Click **Use an application password instead** in the **Connect a client** panel and follow Steps 6 and 7.
+
+## Step 6: Generate a WordPress Application Password
+
+If you are not using FluentHub sign-in, AI clients sign in using a **WordPress Application Password**. This is built into WordPress 5.6 and later, so no extra plugin is needed. Each application gets its own password, which means you can revoke a single AI client without touching your main login.
 
 The **Connect a client** panel links straight to the right screen, so you do not have to go looking for it.
 
@@ -96,9 +121,9 @@ To create a password:
 The password is shown **only once** and cannot be retrieved later. If you lose it before saving, revoke it from the same table and generate a fresh one.
 :::
 
-## Step 6: Copy Your Connection Snippet
+## Step 7: Copy Your Connection Snippet
 
-Back on **MCP for AI Agents**, scroll to the **Connect a client** panel. FluentBooking encodes your credentials for you and fills in a ready-to-paste snippet for whichever AI client you pick.
+Back on **MCP for AI Agents**, scroll to the **Connect a client** panel. FluentBooking encodes your credentials for you and fills in a ready-to-paste snippet for whichever AI client you pick. The snippet names the connection after your site, so you can tell sites apart in your AI client.
 
 1. In the first field, type the WordPress username you generated the password for.
 2. Paste the **Application password** into the second field. Spaces are fine either way.
@@ -113,7 +138,7 @@ The generated snippet already contains your encoded credentials. Treat it like a
 
 ## Connect Your AI Client
 
-With your snippet copied, paste it where your client expects an MCP server. The sections below cover each client, and the snippets shown are the shape FluentBooking generates — always use your own copied version rather than retyping these.
+Paste your copied snippet, from FluentHub sign-in or the application password method, where your client expects an MCP server. The sections below cover each client, and the snippets shown are the shape FluentBooking generates — always use your own copied version rather than retyping these.
 
 ### Before You Start: Node.js and npx
 
@@ -503,7 +528,7 @@ In Claude Code and Claude Desktop these appear in the slash command or prompt pi
 
 Every change the agent makes goes through the same guardrails a person would hit, plus a few built specifically for agents:
 
-- **Permissions come from the account, not the agent.** A connected client inherits exactly the FluentBooking permissions of the WordPress user whose application password it holds. If that account cannot see other hosts' bookings, neither can the agent. If it has no write access, the write tools are never even offered.
+- **Permissions come from the account, not the agent.** A connected client inherits exactly the FluentBooking permissions of the WordPress user it signed in as, through FluentHub or an application password. If that account cannot see other hosts' bookings, neither can the agent. If it has no write access, the write tools are never even offered.
 - **It shows you the change before it makes it.** Anything destructive is previewed first: the agent describes exactly what would happen, and nothing is written until you approve it.
 - **Your approval is tied to that exact change.** The confirmation covers both the booking's current state and the specific change you were shown. An agent cannot get your approval for one thing and then do another.
 - **Retries do not double-book.** If a request times out and the agent tries again, it gets the original result back rather than creating a second booking.
@@ -513,6 +538,7 @@ Every change the agent makes goes through the same guardrails a person would hit
 
 Application Passwords are scoped to a single connection, so revoking one only disconnects that AI client. Your main WordPress login and any other connected apps stay untouched.
 
+- **Disconnect a FluentHub sign-in connection:** In the **Connect a client** panel, click **Manage connections in FluentHub** (or **Manage your connected apps** if you are not an administrator) and remove the AI app there.
 - **Revoke one AI client:** Go to **Users → Profile → Application Passwords**, find the row by name, and click **Revoke**.
 - **Disable MCP entirely:** Switch off the **Enable the FluentBooking MCP server** toggle on the settings page. The endpoint stops responding immediately.
 - **Reduce what the agent can do:** Untick **Scheduling setup** or **Payments** under **Toolsets** and click **Save Settings**. Those tools disappear from the client on its next connection.

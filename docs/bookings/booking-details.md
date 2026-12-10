@@ -140,6 +140,21 @@ If you want to manually mark a booking as completed, simply click on the **Mark 
 
 ![Mark as Completed](/images/bookings/booking-details/mark-as-complete-12.webp)
 
+### Complete or Mark No Show for Each Guest in a Group Booking
+
+In a group booking, you can update each guest on their own. Open the group booking, find the guest in the guest list, and open that guest's menu. You will see two options:
+
+- **Mark As Completed:** Marks only this guest as completed.
+- **No Show:** Marks only this guest as a no-show.
+
+Each option changes only the guest you picked. The other guests in the group stay as they are.
+
+If you mark the whole group as completed at once, FluentBooking completes only the guests who are scheduled or approved. Pending guests are left alone, and each guest is updated only once.
+
+::: tip Important
+Group bookings need [FluentBooking Pro](https://fluentbooking.com/pricing/).
+:::
+
 ## Appointment Rebook
 
 You can easily rebook an appointment for an attendee, and all the information fields will be filled in automatically.

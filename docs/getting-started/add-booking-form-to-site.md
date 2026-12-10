@@ -61,6 +61,8 @@ Lastly, copy the generated link and use it.
 
 * **Other Page:** Use this option to generate links for existing pages on your site. You can select the page from the **Select Page** dropdown field and add parameters Field and Value from the dedicated fields. Now just simply copy the link to use it.
 
+  If you do not see the **Other Page** option, shortcodes and blocks are turned off on your site, so this option is hidden.
+
 ![Other Page](/images/getting-started/add-booking-form-to-site/booking-in-frontend-6-scaled.webp)
 
 

@@ -9,6 +9,10 @@ description: Step-by-step guide to install, activate, and update the FluentBooki
 
 This article will guide you through **installing, activating** and **updating** the **FluentBooking** plugin directly from your **WordPress Site**.
 
+::: tip Important
+FluentBooking needs **WordPress 6.5 or newer**. If your site runs an older version, update WordPress first.
+:::
+
 
 ## Install and Activate FluentBooking
 
