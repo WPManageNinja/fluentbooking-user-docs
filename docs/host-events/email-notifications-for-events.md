@@ -64,13 +64,13 @@ To set up a follow-up, click **Edit** on the follow-up you want to send. The edi
 ![Follow-up email editor with the Timing field set to 1 Hours After](/images/host-events/email-notifications-for-events/follow-up-email-timing.webp)
 
 - **Subject and Email Body:** Edit the default message or write your own. You can use the same shortcodes as the other templates.
-- **Timing:** Enter a number and pick **Minutes After**, **Hours After**, or **Days After**. The time counts from the end of the meeting, not the start. The default is 1 hour after.
+- **Timing:** Enter a number and pick **Minutes After** (up to 59), **Hours After** (up to 24), or **Days After** (up to 99). The time counts from the end of the meeting, not the start. The default is 1 hour after.
 - **+ Add Another Follow-up:** Click this to send more than one follow-up from the same template. For example, send a thank-you an hour later and a check-in a week later.
 - **Status:** Check **Enable this notification email**, then click **Save Email**.
 
 A few things to know about follow-ups:
 
-- For group events, the organizer follow-up goes out once for the whole meeting, not once per attendee.
+- For group events, the organizer follow-up goes out once for the whole meeting, not once per attendee. It is only skipped if every attendee cancels.
 - If a follow-up time has already passed when the booking is made, that follow-up is skipped.
 - If a booking is rescheduled, the follow-up moves to the new meeting time instead of being sent twice.
 

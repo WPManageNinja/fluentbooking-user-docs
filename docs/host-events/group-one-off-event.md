@@ -64,4 +64,6 @@ A pop-up will appear, allowing you to choose how you want to share the event for
 
 ![Share the Event-1](/images/host-events/group-one-off-event/booking-one-off-group-event-9-scaled.webp)
 
+After the meeting, you can mark each guest as completed or as a no-show one by one. See [Complete or Mark No Show for Each Guest](/booking-details#complete-or-mark-no-show-for-each-guest-in-a-group-booking).
+
 This concludes the information on the Group One-off Event in FluentBooking. 

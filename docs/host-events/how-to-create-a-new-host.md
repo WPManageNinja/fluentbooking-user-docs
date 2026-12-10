@@ -38,7 +38,7 @@ You have to give the information about your booking event in the following field
  * **C. Meeting Duration:** Choose how long your meeting will be.
  * **D. Location:** Choose where the meeting will take place (e.g., Zoom, Google Meet, Phone Call). You can add multiple location options by clicking on the **+ Add another location option** button. Zoom, Google Meet, and MS Teams locations need [FluentBooking Pro](https://fluentbooking.com/pricing/); in the free version, those options appear locked.
  * **E. Select your Timezone:** Choose your local timezone. FluentBooking ensures that the meeting time is shown accurately both to you and the attendee based on your timezone.
- * **F. Booking page address:** Choose the address people use to book this host. It starts from the host's name, and FluentBooking checks it as you type so you know it is free. You can [change it later](/host-settings#change-your-booking-page-address) in the host settings.
+ * **F. Booking page address:** Choose the address people use to book this host. Use at least 4 letters or numbers (not only numbers); only lowercase letters, numbers, hyphens, and underscores are allowed. FluentBooking checks it as you type so you know it is free. If you leave it empty, FluentBooking creates one from the user's login. You can [change it later](/host-settings#change-your-booking-page-address) in the host settings.
 
 
 After that, click on the **Continue** button to save it.

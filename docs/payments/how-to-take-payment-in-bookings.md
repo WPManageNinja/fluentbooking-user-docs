@@ -63,6 +63,12 @@ If you need to add more services or items, click the **Add More Item** button an
 
 ![Payment Settings](/images/payments/how-to-take-payment-in-bookings/payment-settings-03-scaled.webp)
 
+## When a Payment Arrives Late
+
+If a guest pays after a pending booking has already been cancelled or rejected and its time slot released, FluentBooking records the payment on the booking, adds a note to the activity log, and emails the hosts. The booking stays cancelled, so you can decide whether to rebook the guest or refund the payment. This works for Stripe and PayPal, which need [FluentBooking Pro](https://fluentbooking.com/pricing/), as well as [FluentCart](/fluentcart-integration-with-fluentbooking#when-a-payment-arrives-late) and [Fluent Forms](/fluent-form-integration-with-fluentbooking#when-a-payment-arrives-late) bookings.
+
+A failed payment holds the time slot the same way an unpaid one does. Once the auto-cancel time passes, the booking is cancelled and the slot opens up for other people.
+
 ## Use FluentCart Checkout (Recommended)
 
 If you want a modern, high-converting checkout experience, use the **FluentCart** integration. You must have the **FluentCart plugin installed and activated** to use this feature.

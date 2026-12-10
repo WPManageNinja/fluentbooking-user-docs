@@ -94,6 +94,8 @@ By enabling the **Always** option, attendees will not be able to reschedule a me
 
 ![Attendee Cannot Reschedule](/images/host-events/how-to-set-booking-advanced-settings/advanced-settings-fluentbooking-7.webp)
 
+Whatever you set here, attendees can never cancel or reschedule a meeting once it has started.
+
 >[!Note]
 > The cutoffs for **Requires Confirmation**, **Attendee Cannot Cancel**, and **Attendee Cannot Reschedule** all accept **Minutes**, **Hours**, or **Days**, up to a maximum of 30 days in every unit. If you enter a value outside that range, an inline warning appears and the settings are not saved until you correct it.
 

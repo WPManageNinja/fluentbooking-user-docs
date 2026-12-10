@@ -67,7 +67,7 @@ Once mapped, an answer submitted through that form field is saved as the booking
 
 ## When a Payment Arrives Late
 
-If your form takes payment, the payment can sometimes come in after a pending booking has already been cancelled and its time slot released. When that happens, FluentBooking records the payment on the booking, links it to the form entry, adds a note to the booking's activity log, and emails the hosts.
+If your form takes payment, the payment can sometimes come in after a pending booking has already been cancelled or rejected and its time slot released. When that happens, FluentBooking records the payment on the booking, links it to the form entry, adds a note to the booking's activity log, and emails the hosts.
 
 The booking stays cancelled, so nobody is double-booked. You can then decide whether to rebook the attendee or refund the payment.
 

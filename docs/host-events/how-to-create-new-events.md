@@ -53,12 +53,12 @@ After that, click on the **Continue** button to save it.
 
 ### Set Availability for a New Host
 
-If the host does not have a default schedule yet, the event screen also asks when people can book them. You can choose one of these options:
+If the host does not have a default schedule yet, the event screen shows a **Your availability** section that asks when people can book them.
 
-- **Set my weekly hours:** Set the days and hours you are available. This becomes the host's default schedule, and you can change it any time under [Availability](/availability-management).
-- **Use an existing schedule:** Pick a schedule you have already created.
+- **Set my weekly hours:** Set the days and hours the host is available. This is selected by default. FluentBooking saves these hours as the host's default schedule, named **Weekly Hours**, and you can change it any time under [Availability](/availability-management).
+- **Use an existing schedule:** Pick a schedule the host already has. This option only appears if the host already has at least one schedule. If you choose it, you must select a schedule before you click **Continue**.
 
-You need to choose one before you can save the event. If you are creating an event for another host, you need permission to manage that host's availability.
+To set up hours for another host, you need permission to manage that host's availability (for example, the **Manage All Availabilities** permission). Without it, you will see a message asking the host to set their hours under **Availability** first.
 
 In the next step, you’ll find settings for your booking, including:
 

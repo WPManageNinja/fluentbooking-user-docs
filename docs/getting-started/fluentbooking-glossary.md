@@ -58,7 +58,7 @@ A quick-reference guide to every key term, feature, and concept you will encount
 
 ## E
 
-* **Email Notifications**: Automated emails triggered by booking lifecycle events (new booking, cancellation, reschedule, reminder). Each event has its own notification settings for both the host and the attendee. See [Email Notifications](/email-notifications-for-events).
+* **Email Notifications**: Automated emails triggered by booking lifecycle events (new booking, cancellation, reschedule, reminder, follow-up after the meeting). Each event has its own notification settings for both the host and the attendee. See [Email Notifications](/email-notifications-for-events).
 
 * **Event Trigger**: The booking lifecycle stage (New Booking, Booking Cancelled, Booking Rescheduled, etc.) that activates an integration feed. You select the trigger when configuring integrations such as [FluentCRM](/fluentcrm-integration-with-fluentbooking) or [Webhooks](/webhook-integration-with-fluentbooking).
 
@@ -125,7 +125,7 @@ A quick-reference guide to every key term, feature, and concept you will encount
 
 * **Nextcloud Calendar**: An open-source, self-hosted calendar server. FluentBooking can sync bookings to a Nextcloud calendar over CalDAV. See [Nextcloud Calendar Integration](/nextcloud-calendar-integration-with-fluentbooking).
 
-* **Notification**: An automated message (email or SMS) sent to the host, attendee, or additional recipients when a booking event occurs (new booking, cancellation, reschedule, reminder, etc.). See [Email Notifications](/email-notifications-for-events).
+* **Notification**: An automated message (email or SMS) sent to the host, attendee, or additional recipients when a booking event occurs (new booking, cancellation, reschedule, reminder, follow-up after the meeting, etc.). See [Email Notifications](/email-notifications-for-events).
 
 
 ## O
@@ -166,7 +166,7 @@ A quick-reference guide to every key term, feature, and concept you will encount
 
 * **Single One-off Event**: A one-time event slot for a single attendee on a specific date and time — for example, a specific demo session you schedule and share the link for. See [Single One-off Event](/single-one-off-event).
 
-* **Slug**: The URL-friendly text identifier for a calendar, booking event, or team page. For example, a host with slug `dr-jane` has a landing page at `yourdomain.com/booking/dr-jane`. You set the slug in host and calendar settings.
+* **Slug**: The URL-friendly text identifier for a calendar, booking event, or team page. For example, a host with slug `dr-jane` has a landing page at `yourdomain.com/booking/dr-jane`. For a host, this is the **booking page address**, which you choose when you create the host and can change later in [Host Profile Settings](/host-settings#change-your-booking-page-address).
 
 * **Stripe**: A widely used online payment gateway. FluentBooking's Stripe integration lets you accept credit and debit card payments for paid booking events. See [Stripe Integration](/stripe-integration-with-fluent-booking).
 

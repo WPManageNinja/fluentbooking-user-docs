@@ -87,7 +87,7 @@ To connect with one URL, follow these steps:
 2. If FluentHub sign-in is off, click **Turn on FluentHub sign-in**. Only a site administrator can do this.
 3. Under **Connect with one URL**, pick the tab for your AI app and copy the snippet. It already contains your one URL.
 4. Paste the snippet into your AI app the same way as described in [Connect Your AI Client](#connect-your-ai-client).
-5. When your AI app asks you to sign in, log in with your WordPress account and approve the connection.
+5. When your AI app asks you to sign in, sign in with your WordPress account. There is no password to copy.
 
 Who can connect this way:
 
@@ -288,7 +288,7 @@ args = [
 
 ### Other MCP Clients
 
-The **Other** tab gives you a generic configuration block you can adapt for any MCP-compliant client. Point it at your **Endpoint URL**, set the transport to streamable HTTP, and pass the `Authorization: Basic` header exactly as generated.
+The **Other** tab gives you a generic configuration block you can adapt for any MCP-compliant client. Point it at the endpoint URL shown in the snippet (usually `https://your-site.com/wp-json/fluent-booking/mcp`), set the transport to streamable HTTP, and pass the `Authorization: Basic` header exactly as generated.
 
 ## Verify the Connection
 
@@ -575,7 +575,7 @@ Give each AI client its own Application Password — one for Cursor, one for Cla
 
 **Q: It works locally but not in production.**
 
-**A:** Confirm the **Endpoint URL** uses the same scheme (`http` or `https`) and domain your AI client is configured with. WordPress Application Passwords also require HTTPS and a reachable REST API at `/wp-json/`.
+**A:** Confirm the endpoint URL in your snippet uses the same scheme (`http` or `https`) and domain your AI client is configured with. WordPress Application Passwords also require HTTPS and a reachable REST API at `/wp-json/`.
 
 **Q: Can the agent see bookings that belong to other hosts?**
 
