@@ -7,6 +7,85 @@ description: Latest FluentBooking updates—new features, bug fixes, and improve
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in FluentBooking.
 
+## FluentBooking v2.7.0
+
+*Released on December 9, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Introduced: Follow-up Email and SMS After the Meeting
+• Added: Booking Page Address Chosen in Onboarding and Changeable Later
+• Added: Availability Setup on First Use and on New Events
+• Added: Per-Guest Complete and No-Show in Group Bookings
+• Added: One-URL MCP Connection Through FluentHub
+• Added: Late Payment Notices for Cart and Fluent Forms Bookings
+```
+
+```markdown [🚀 Improvements]
+• Improved: MCP Server and Tools Follow the Fluent MCP Standard
+• Improved: Real Provider Error Codes in Conferencing and SMS Logs
+• Improved: Payment Timeout and Link Options Hidden When Unavailable
+• Improved: Minimum WordPress Version Raised to 6.5
+```
+
+```markdown [🔒 Security]
+• Security: Guest Hash Hidden From Exports, Titles and Non-Host Users
+• Security: Role Checks on Team Calendars, Exports, Imports and Feeds
+• Security: Hardened Payments, Refunds and Gateway Webhooks
+• Security: Stored XSS and Shortcode Injection in Blocks, Logs and Emails
+• Security: Hardened Public Form Rate Limits, Uploads, IDs and REST Routes
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed: Calendar Import Losing Schedules, Timezones and Event Settings
+• Fixed: One-Off and Team Calendars Skipped on Import
+• Fixed: FluentCart Short Payments, Offline Bookings and Redirects
+• Fixed: Late Payment Not Reviving Rejected and Recurring Bookings
+• Fixed: Stripe Checkout Expiry and Per-Payment Confirm Limits
+• Fixed: Pending PayPal IPN Blocking Later Payment and Repeating Emails
+• Fixed: Coupon Codes Lost, Double-Counted or Checked Out of Order
+• Fixed: Remote Busy Times Cached as Free Slots or Across Date Ranges
+• Fixed: Outlook Token Loss, Open Busy Slots and Wrong Lookup URL
+• Fixed: Apple and Nextcloud Decrypt Failure, 404 and Group Reschedule
+• Fixed: Zoom Meeting Kept After a Round Robin Host Change
+• Fixed: Stored Secrets Encrypted Twice
+• Fixed: Overlapping Group Slots Bookable and Spots Shared Across Midnight
+• Fixed: Full Group Event Staying Closed After a Delete or Auto-Cancel
+• Fixed: Deleted Host Schedule Blocking Availability Saves
+• Fixed: Manual WordPress UTC Offset Read as UTC in Dashboards and MCP
+• Fixed: Admin Reschedule Replacing the Guest's Timezone and Host Record
+• Fixed: Booking Forms Clashing on Multi-Widget and Conversational Pages
+• Fixed: Silent Upload Errors and Missing Size Limit in the Public Form
+• Fixed: File Field Links and Saved Defaults in Booking Questions
+• Fixed: Date Picker Cut Off or Opening Off-Screen
+• Fixed: Admin Language Ignored by Element Plus, Date Pickers and Week Start
+• Fixed: Missing Availability Icons and Shortcode Chip in Dark Mode
+• Fixed: Recurring Occurrences Out of Order and Runaway Repeat Rules
+• Fixed: Backslashes Lost From Cancel Reasons
+• Fixed: Hidden Events Showing in the Elementor Widget and Picker
+• Fixed: Unparsable Dates, Null Bytes and Duplicate Times Accepted
+• Fixed: FluentCRM Resubscribing Contacts and Dropping Tags
+• Fixed: MCP Abilities Route Crash and Notices on Object Input
+• Fixed: Transaction Edits Breaking Refunds and Losing the Gateway ID
+• Fixed: Broken Booking Pages, Portal Errors and PHP Deprecations
+• Fixed: RTL Date Order in the Booking Summary
+• Fixed: Admin Calendars Ignoring the Calendar Start Day
+• Fixed: Fluent Forms Calendars Hitting the Rate Limit
+• Fixed: Co-Hosts Missing From Their Own Bookings List
+• Fixed: Coordinator Blocked From Admin Bookings on Paid Events
+• Fixed: Unknown Event Type Saved and Schedule Title Lost on Rename
+• Fixed: Twilio Shown as Connected Without Credentials
+• Fixed: SMS Reminders Stacking or Skipped After a Reschedule
+• Fixed: GET Webhook Payload Clashing With the URL Query
+• Fixed: SmartCode Values Not Encoded in Redirect URLs
+• Fixed: Guests Shortcode Missing on Group Events
+• Fixed: Offline Bookings Skipping the Confirmation Flow
+• Fixed: Duplicate Location Types in Admin Booking
+```
+
+:::
+
 ## FluentBooking v2.6.0
 
 *Released on November 4, 2026*

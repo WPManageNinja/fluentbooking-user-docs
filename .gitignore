@@ -11,3 +11,8 @@ __pycache__/
 
 # Raw screenshot PNGs (only the exported .webp files are committed)
 /scripts/screenshots/raw
+
+# Local-only tooling: kept in the repo as-is, local changes are not pushed
+/scripts/
+/.claude/
+/CLAUDE.md
