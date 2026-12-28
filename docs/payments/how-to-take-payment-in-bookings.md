@@ -69,6 +69,20 @@ If a guest pays after a pending booking has already been cancelled or rejected a
 
 A failed payment holds the time slot the same way an unpaid one does. Once the auto-cancel time passes, the booking is cancelled and the slot opens up for other people.
 
+## Set How Long an Unpaid Booking Is Held
+
+FluentBooking holds the time slot while a guest completes the payment. If the guest does not pay in time, the booking is cancelled and the slot opens up again. 
+
+To choose how long the slot is held, go to **Settings → General** and set **Mark booking as cancelled automatically after**. The default is **10 Minutes**.
+
+This option only appears when at least one payment method is active on your site. If you do not see it, enable a payment method first. Click **Save Settings** to apply your change.
+
+For Stripe, the checkout page also expires shortly after this time, so a guest cannot pay on a stale page.
+
+![Mark booking as cancelled automatically after setting in General Settings](/images/payments/how-to-take-payment-in-bookings/auto-cancel-unpaid-bookings.webp)
+
+
+
 ## Use FluentCart Checkout (Recommended)
 
 If you want a modern, high-converting checkout experience, use the **FluentCart** integration. You must have the **FluentCart plugin installed and activated** to use this feature.
