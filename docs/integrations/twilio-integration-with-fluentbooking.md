@@ -122,3 +122,7 @@ You can also send a follow-up by SMS once a meeting ends. In the **SMS Notificat
 Both are turned off by default. Click **Edit** on the one you want, write your message, and set the **Timing** in **Minutes After**, **Hours After**, or **Days After**. The time counts from the end of the meeting. Click **+ Add Another Follow-up** to send more than one, then click **Save SMS**.
 
 Follow-up SMS works the same way as [follow-up emails](/email-notifications-for-events#sending-a-follow-up-after-the-meeting).
+
+## Troubleshoot SMS Errors
+
+If Twilio cannot send a message, the booking's activity log shows a **Twilio API Error** entry. The entry includes the reply from Twilio, so you can see why the message failed, such as an invalid number or wrong credentials.

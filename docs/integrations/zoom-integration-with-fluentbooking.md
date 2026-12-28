@@ -124,3 +124,7 @@ The host of the Fluentbooking and the attendees will receive the **Zoom video li
 
 
 
+
+## Troubleshoot Zoom Errors
+
+If FluentBooking cannot create or delete a Zoom meeting, the booking's activity log shows a **Zoom API** error with the reply from Zoom. When Zoom sends an error code, it appears in brackets at the end of the message, for example `(4711)`. Search for that code in Zoom's developer documentation to find the cause.
