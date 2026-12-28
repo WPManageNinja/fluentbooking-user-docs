@@ -38,6 +38,46 @@ But, you need the **License key** to activate all the **FluentBooking** features
 ![Active button](/images/getting-started/install-activate-and-update-fluentbooking/active-button-scaled-2.webp)
 
 
+## Create Your First Booking Event
+
+The first time you open FluentBooking, a short setup guide walks you through your first booking event. It takes less than a minute. You choose your event details, your booking page address, and your weekly hours, and FluentBooking creates your host and event for you.
+
+### Step 1: Add the Event Details
+
+On the **Getting Started** screen, fill in the **Event Details**:
+
+- **Event Type:** Choose how people book you. The default is **One to One**. Group, Round Robin, and Collective events need [FluentBooking Pro](https://fluentbooking.com/pricing/).
+- **Event Name:** Enter a title, such as `30 Minute Consultation`. You can also pick a color for the event.
+- **Description:** Add a short note that people see on the booking page. This is optional.
+- **Meeting Duration:** Choose how long each meeting lasts. The default is **30 Minutes**.
+- **Location:** Choose where you meet, such as a phone call or an in-person address. Click **+ Add another location option** to offer more than one.
+- **Select Your Timezone:** Check that your timezone is correct. FluentBooking shows your current date and time below it, so you can confirm.
+- **Booking page address:** Enter the address people use to book you.
+
+![Event details step with the Booking page address field](/images/getting-started/install-activate-and-update-fluentbooking/onboarding-event-details.webp)
+
+Your booking page address needs at least four letters or numbers, and it cannot be only numbers. FluentBooking checks the address as you type. It shows **This address is available.** or asks you to choose another one if it is taken. You can change the address later. See [Change Your Booking Page Address](/host-settings#change-your-booking-page-address).
+
+If FluentCRM, FluentSMTP, or FluentCart is not installed yet, a **Setup Recommended Features** section appears above the event details. Turn on the features you want, and FluentBooking installs them for you. Only administrators who can install plugins see this section.
+
+Click **Continue** when you are done.
+
+### Step 2: Set Your Weekly Hours
+
+Next, **Create Your Availability**. FluentBooking shows your **Weekly Hours**. Monday to Friday, 09:00 to 17:00 is selected by default.
+
+![Weekly hours step of the setup guide](/images/getting-started/install-activate-and-update-fluentbooking/onboarding-availability.webp)
+
+- Check or uncheck a day to make it available or **Unavailable**.
+- Change the start and end times for any day.
+- Click the **+** icon beside a day to add another time range, such as a break in the middle of the day.
+
+Click **Continue** to finish. FluentBooking saves your hours as your default schedule, named **Weekly Hours**. You can change it any time from [Availability](/availability-management).
+
+### Step 3: Join the Email Updates (Free Version Only)
+
+If you use the free version, the guide ends with a short sign-up for product updates. Enter your name and email address and click **Get Updates**, or click **Skip** to go straight to your dashboard. This step does not appear when FluentBooking Pro is active.
+
 ## How to Update FluentBooking
 
 
